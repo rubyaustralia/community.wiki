@@ -2,4 +2,9 @@
 
 * [[Home]]
 * [[Documents|DocsOfficialDocuments]]
-  * [[Ruby Australia Constitution|DocsConstitution]]
+* [[Events]]
+* [[Committee]]
+* [[Sponsors]]
+* [[Communication]]
+* [[IT Services|ITServicesList]]
+* [[Other Services|OtherServices]]
