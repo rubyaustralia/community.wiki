@@ -6,7 +6,7 @@ Links to [[other pages within this wiki|DocsConstitution]] will appear normally,
 
 * [[Documents|DocsOfficialDocuments]]
   * [[Ruby Australia Constitution|DocsConstitution]]
-  * [[Ruby Australia Code Of Conduct|DocsCodeOfConduct]]
+  * [[Ruby Australia Code Of Conduct|Code of Conduct]]
   * [[Meetings|DocsCommitteeMeetings]] - what meetings we hold, when and why
     * [[General Meeting Minutes|DocsGeneralMeetingMinutesList]] - a list of AGM and SGM minutes
   * [[Government Reporting|DocsGovernmentReporting]]
