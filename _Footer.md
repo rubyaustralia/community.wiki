@@ -1,0 +1,1 @@
+If you see odd text at the end of a page like [^label], this is a markdown footnote without rendering. Note that this is a GitHub bug that has existed for several years; namely, GitHub wikis **do not support** all of the GitHub-Flavored Markdown specification.
