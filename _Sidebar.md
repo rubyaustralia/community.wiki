@@ -1,6 +1,5 @@
-[### Home](test)
+### Navigation
 
-### Documents
-
-* [[Ruby Australia Constitution|DocsConstitution]]
-*
+* [[Home]]
+* [[Documents|DocsOfficialDocuments]]
+  * [[Ruby Australia Constitution|DocsConstitution]]
