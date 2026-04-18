@@ -4,17 +4,28 @@ This wiki is the public-facing documentation for [Ruby Australia](https://ruby.o
 
 Links to [[other pages within this wiki|DocsConstitution]] will appear normally, while links to the confidential [Ruby Australia committee wiki &nearr;](https://github.com/rubyaustralia/committee/wiki) will be indicated by an arrow.
 
-* [[Official Documents|DocsOfficialDocuments]]
-  * [[Constitution|DocsConstitution]] - Ruby AU Constitution
-  * [[Code Of Conduct|DocsCodeOfConduct]] - Ruby AU Code of Conduct
-    * [[Incident Reports|DocsCOCIncidentReportsList]] - List of CoC incident reports
-  * [[Strategic Planning|DocsStrategicPlanning]] - Ruby AU strategic direction and planning
+* [[Documents|DocsOfficialDocuments]]
+  * [[Ruby Australia Constitution|DocsConstitution]]
+  * [[Ruby Australia Code Of Conduct|DocsCodeOfConduct]]
   * [[Meetings|DocsCommitteeMeetings]] - what meetings we hold, when and why
-    * [[Committee Meeting Minutes|DocsCommitteeMinutesList]] - list of committee meeting minutes
-    * [[General Meeting Minutes|DocsGeneralMeetingMinutesList]] - list of General Meeting (AGM+SGM) minutes (will move to public wiki eventually)
-  * [[Government Reporting|DocsGovernmentReporting]] - documents (what, when and why) we need to send to government agencies
-    * [[Consumer Affairs|DocsConsumerAffairs]] - what and when we need to submit to CAV
-    * [[List of Consumer Affairs Docs|DocsConsumerAffairsList]] - list of docs submitted to CAV
-    * [[ATO|DocsATO]] - what and when we need to submit to ATO
-    * [[List of ATO Docs|DocsATOList]] - list of docs submitted to ATO
-    * [BAS Quarterly Submission Process](https://github.com/rubyaustralia/committee/wiki/BAS-Management)
+    * [[General Meeting Minutes|DocsGeneralMeetingMinutesList]] - a list of AGM and SGM minutes
+  * [[Government Reporting|DocsGovernmentReporting]]
+    * [[Consumer Affairs Victoria|DocsConsumerAffairs]] - what and when we need to submit to CAV
+    * [[ATO|DocsATO]]
+    * [BAS Quarterly Submission Process &nearr;](https://github.com/rubyaustralia/committee/wiki/BAS-Management)
+  * [[Financials]] `#TODO`
+* [[Events]]
+  * [RubyConf AU wiki](https://github.com/rubyaustralia/rubyconfau2024/wiki)
+  * [[How to organise a Ruby Retreat|EventRubyRetreatHowto]]
+  * [[List of Ruby Retreats|EventRubyRetreatsList]]
+  * [[RailsGirls|EventRailsGirls]]
+  * [[List of RailsGirls Events|EventRailsGirlsList]]
+  * [[Meetups]]
+    * [[Adelaide|MeetupAdelaide]]
+    * [[Brisbane|MeetupBrisbane]]
+    * [[Melbourne|MeetupMelbourne]]
+    * [[Perth|MeetupPerth]]
+    * [[Sydney|MeetupSydney]]
+  * [[Other events|EventsOther]]
+  * [Email campaigns for events &nearr;](https://github.com/rubyaustralia/committee/wiki/Events-And-Campaigns)
+* [[Committee]]

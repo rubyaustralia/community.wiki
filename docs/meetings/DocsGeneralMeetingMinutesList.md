@@ -1,0 +1,7 @@
+# Minutes of General Meetings
+
+* [[2024 Annual General Meeting|AGMMinutes20241019]] (20241019)
+* [[2024 Special General Meeting|SGMMinutes20240520]] (20240520)
+* [[2023 Annual General Meeting|AGMMinutes20231127]] (20231127) 
+
+`#TODO: transfer minutes prior to Nov 2023`
