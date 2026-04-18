@@ -1,1 +1,1 @@
-Ruby Australia [https://ruby.org.au]
+[Ruby Australia](https://ruby.org.au)
