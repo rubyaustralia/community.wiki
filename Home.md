@@ -9,6 +9,5 @@ Links to [[other pages within this wiki|DocsConstitution]] will appear normally,
 * [[Committee]]
 * [[Sponsors]]
 * [[Communication]]
-* [[IT Services|ITServicesList]] - all IT services we actively use
-* Other services
-  * [[PO Box|PO-box]]
+* [[IT Services|ITServicesList]]
+* [[OtherServices|Other services]]
