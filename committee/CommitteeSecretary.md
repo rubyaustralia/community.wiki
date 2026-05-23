@@ -19,17 +19,17 @@ Reminder: As Secretary, you will be given administrative access to a number of s
 ### GitHub
 * Expectation is that if you're reading this, you've already been promoted to the "Ruby Australia Committee" team.
 * In GitHub terminology, you'll likely now have "maintainer" level access to all resources (repos, issues, projects etc.) under the github.com/rubyaustralia umbrella organisation.
-* #TODO: If/when you are comfortable performing administration on GitHub, you should be granted admin access; #TODO: adding new committee members to Committee Team [https://github.com/orgs/rubyaustralia/teams]
+* #TODO: If/when you are comfortable performing administration on GitHub, you should be granted admin access; #TODO: adding new committee members to Committee Team [https://github.com/orgs/rubyaustralia/teams 🔒]
 
 ### Slack
 * [Aside: If you somehow have managed to become Secretary while not yet having an account on the Ruby AU Slack, you should arrange an account as a matter of urgency; sign up here: https://www.ruby.org.au/slack ]
 * You'll need someone to give you access to the #committee channel - 
-* Other channels may also be relevant and will depend on what [[portfolio|CommitteePortfolios]] you become responsible for.
+* Other channels may also be relevant and will depend on what portfolio you become responsible for.
 * (For long-time Slack users) As Secretary, you may be invited to take on a "Workspace Admin" role. If you accept, you will be added to the #admins channel.
   * Recommendation: as a new admin, before taking any irreversible admin action (deleting posts, deleting accounts, changing settings from the admin web interface, etc.), it's advisable to consult with other admins first via the #admins channel
 
 ### Consumer Affairs Victoria
-* Sign up here: https://www.consumer.vic.gov.au/mycav/sign-in
+* Sign up here: [https://www.consumer.vic.gov.au/mycav/sign-in &nearr;](https://www.consumer.vic.gov.au/mycav/sign-in)
 * Note: you **have** to use your own name & email, and **not** sign up with the secretary@ruby.org.au account - so you don't need to wait for access to that account
 * Choose your email carefully; there's no easy way to change your email afterwards!
 * Using a personal email address should be fine; using it to access to CAV is infrequent

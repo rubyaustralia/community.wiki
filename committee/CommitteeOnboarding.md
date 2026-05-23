@@ -57,7 +57,7 @@ Use the above template so they know to complete all tasks
 - [ ] Confirm if any documentation about your role needs to be updated
 
 
-## Individual Roles
+# Individual Roles
 
 ## President
 

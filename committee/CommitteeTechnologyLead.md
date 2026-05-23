@@ -3,10 +3,10 @@
 Ongoing expectations
 
 * Ensuring the Website maintains current functionality and availability
-* Ensuring development of the current "focus" ticket of [ruby.org.au](http://ruby.org.au/) if required
+* Ensuring development of the current "focus" ticket of [ruby.org.au &nearr;](http://ruby.org.au/) if required
 * Ensuring all viable tickets are visible in the Ruby volunteer project
 * Ensuring adequate resources for development volunteers as required
-* Ensuring all issues for [ruby.org.au](http://ruby.org.au/) are labelled correctly within 1 week
+* Ensuring all issues for [ruby.org.au &nearr;](http://ruby.org.au/) are labelled correctly within 1 week
 * Ensuring All Github roles are assigned correctly within 1 week
 * Ensuring all Slack Admin roles are assigned correctly within 1 week
 * Ensuring all pull requests are assigned review within 1 week
@@ -29,4 +29,4 @@ The Technology Lead has ultimate authority over the direction of the ruby.org.au
 
 Useful info: 
 
-We currently have a number of legacy members in Ruby Australia. As we have a process for resignation from Ruby Australia for those who wish to leave, it is better to leave inactive members than to delete their accounts and prevent their return. 
+We currently have a number of legacy members in Ruby Australia. As we have a process for resignation from Ruby Australia for those who wish to leave, it is better to leave inactive members than to delete their accounts and prevent their return.
