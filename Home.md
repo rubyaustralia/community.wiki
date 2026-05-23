@@ -50,3 +50,36 @@ Links to [[other pages within this wiki|DocsConstitution]] will appear normally,
   * [[Training|CommitteeTraining]]
     * [[Committee Basics|CommitteeBasics]]
     * [[Onboarding|CommitteeOnboarding]]
+* [[Sponsors]]
+  * [[Sponsor Benefits|SponsorBenefits]]
+  * [[Sponsor Levels|SponsorLevels]]
+  * [Sponsor Prospectus Source](https://github.com/rubyaustralia/ruby-au-sponsorship/tree/main/prospectus-current/src) - sponsorship prospectus source (now stored in GH) :link:
+  * [[Sponsor Prospectus HowTo|SponsorProspectusHowTo]]
+  * [[Sponsorship FAQ|SponsorshipFAQ]]
+  * [[Sponsors|SponsorCRM]] - TODO implement basic CRM for tracking sponsors and benefits
+  * [[Sponsors|SponsorsListOfAllSponsors]]
+    * [[List of Current Sponsors|SponsorsCurrent]] - list of dossiers on each sponsor
+    * [[List of Prospective Sponsors|SponsorsProspective]] - list of dossiers on each sponsor
+    * [[List of Former Sponsors|SponsorsFormer]] - list of dossiers on each sponsor
+* [[Communication]]
+    * [[Blogging]] - guidelines for posting news on ruby.org.au
+* [[Internal IT Services|ITServicesList]] - all IT services we actively use
+  * [[1Password|ITService1Password]] - 1Password for managing authentication to our various online services
+  * [[Domain Management|ITServiceDNS]] - Domain name registration and DNS services
+  * [[GitHub|ITServiceGitHub]] - code hosting; meetup topics; committee issue tracking & project management
+  * [[Google Apps|ITServiceGoogleApps]] - Google Workspace for Nonprofits
+  * [[Google Groups|ITServiceGoogleGroups]] - Google Groups for Ruby Australia
+  * [[Heroku|ITServiceHeroku]] - web hosting
+  * [[Slack|ITServiceSlack]] - online community discussions
+  * [[Social Media|ITServiceSocialMedia]] - our various social media accounts: LinkedIn, Instagram, FB, Twitter
+  * [[YouTube|ITServiceYouTube]] - video recordings from RubyConf AU and some of our meetups
+  * [[Xero|ITServiceXero]] - financials+accounting for Ruby AU
+  * [[Zoom|ITServiceZoom]] - virtual meeting service (used for meetups, committee, bookclub, meditation)
+  * [[Email Management|ITServiceEmail]] - addresses; aliases; mail lists
+  * [[Website Management|Websites]] - how to manage site deployment and updates
+    * [Ruby AU](https://github.com/rubyaustralia/committee/wiki/Websites#ruby-australia-website)
+    * [RubyConf AU](https://github.com/rubyaustralia/committee/wiki/Websites#rubyconf-au-website)
+    * [[Events and Campaigns|Events-And-Campaigns]] - how to create an event and send an email campaign
+  * [[Data backups|ITServiceBackups]] - TODO: do we even have anything?
+* Other services
+  * [[PO Box|ServicePOBox]]
