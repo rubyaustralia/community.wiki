@@ -10,9 +10,9 @@ Links to [[other pages within this wiki|DocsConstitution]] will appear normally,
   * [[Meetings|DocsCommitteeMeetings]] - what meetings we hold, when and why
     * [[General Meeting Minutes|DocsGeneralMeetingMinutesList]] - a list of AGM and SGM minutes
   * [[Government Reporting|DocsGovernmentReporting]]
-    * [[Consumer Affairs Victoria|DocsConsumerAffairs]] - what and when we need to submit to CAV
     * [[ATO|DocsATO]]
     * [BAS Quarterly Submission Process 🔒](https://github.com/rubyaustralia/committee/wiki/BAS-Management)
+    * [[Consumer Affairs Victoria|DocsConsumerAffairs]] - what and when we need to submit to CAV
   * [[Financials]] `#TODO`
 * [[Events]]
   * [RubyConf AU wiki &nearr;](https://github.com/rubyaustralia/rubyconfau2024/wiki)
@@ -30,39 +30,36 @@ Links to [[other pages within this wiki|DocsConstitution]] will appear normally,
   * [[Email campaigns for events|Events-And-Campaigns]]
 * [[Committee]]
   * [[Roles and Responsibilities|CommitteeRoles]]
-    * [[President|CommitteePresident]] - what the President does
-    * [[Vice President|CommitteeVicePresident]] - what the Vice President does
-    * [[Treasurer|CommitteeTreasurer]] - what the Treasurer does
-    * [[Secretary|CommitteeSecretary]] - what the Secretary does
-    * [[General Members|CommitteeGeneralMember]] - what the General Members do
-    * [[National Events Lead|CommitteeEventsLead]] - what the National Events Lead does
-    * [[National Meetups Lead|CommitteeMeetupsLead]] - what the National Meetups Lead does
-    * [[Documentation Lead|CommitteeDocumentationLead]] - what the Documentation Lead does
-    * [[Technology Lead|CommitteeTechnologyLead]] - what the Technology Lead does
-    * [[National Diversity Lead|CommitteeDiversityLead]] - what the National Diversity Lead does
-    * [[Sponsorship Relationship Manager|CommitteeSponsorshipRelationshipManager]] - what the Sponsorship Relationship Manager does
-    * [[Sponsorship Acquisitions Lead|CommitteeSponsorshipAcquisitionsLead]] - what the Sponsorship Acquisitions Lead does
-    * [[Community Outreach Lead|CommitteeCommunityOutreachLead]] - what the Community Outreach Lead does
-    * [[Historical List of Committee Members|DocsCommitteeMembersHistoryList]] - by date of election+expiration; role
-  * [[Assignments|CommitteeeAssignments]] - Assignments for committee members
-    * [[Sponsorship Rep|CommitteeSponsorshipRep]]
-    * in progress - meetup rep? documentation? social media?)
+    * [[President|CommitteePresident]]
+    * [[Vice President|CommitteeVicePresident]]
+    * [[Treasurer|CommitteeTreasurer]]
+    * [[Secretary|CommitteeSecretary]]
+    * [[General Members|CommitteeGeneralMember]]
+    * [[National Events Lead|CommitteeEventsLead]]
+    * [[National Meetups Lead|CommitteeMeetupsLead]]
+    * [[Documentation Lead|CommitteeDocumentationLead]]
+    * [[Technology Lead|CommitteeTechnologyLead]]
+    * [[National Diversity Lead|CommitteeDiversityLead]]
+    * [[Sponsorship Relationship Manager|CommitteeSponsorshipRelationshipManager]]
+    * [[Sponsorship Acquisitions Lead|CommitteeSponsorshipAcquisitionsLead]]
+    * [[Community Outreach Lead|CommitteeCommunityOutreachLead]]
+    * [[Historical List of Committee Members|CommitteeMembersHistoryList]] - by date of election+expiration; role
   * [[Training|CommitteeTraining]]
     * [[Committee Basics|CommitteeBasics]]
     * [[Onboarding|CommitteeOnboarding]]
 * [[Sponsors]]
   * [[Sponsor Benefits|SponsorBenefits]]
   * [[Sponsor Levels|SponsorLevels]]
-  * [Sponsor Prospectus Source](https://github.com/rubyaustralia/ruby-au-sponsorship/tree/main/prospectus-current/src) - sponsorship prospectus source (now stored in GH) :link:
+  * [Sponsor Prospectus Source &nearr;](https://github.com/rubyaustralia/ruby-au-sponsorship/tree/main/prospectus-current/src) - sponsorship prospectus source (now stored in GH) :link:
   * [[Sponsor Prospectus HowTo|SponsorProspectusHowTo]]
-  * [[Sponsorship FAQ|SponsorshipFAQ]]
   * [[Sponsors|SponsorCRM]] - TODO implement basic CRM for tracking sponsors and benefits
   * [[Sponsors|SponsorsListOfAllSponsors]]
-    * [[List of Current Sponsors|SponsorsCurrent]] - list of dossiers on each sponsor
-    * [[List of Prospective Sponsors|SponsorsProspective]] - list of dossiers on each sponsor
-    * [[List of Former Sponsors|SponsorsFormer]] - list of dossiers on each sponsor
+    * [[List of Current Sponsors|SponsorsCurrent]]
+    * [[List of Prospective Sponsors|SponsorsProspective]]
+    * [[List of Former Sponsors|SponsorsFormer]]
 * [[Communication]]
     * [[Blogging]] - guidelines for posting news on ruby.org.au
+    * [[Websites]]
 * [[Internal IT Services|ITServicesList]] - all IT services we actively use
   * [[1Password|ITService1Password]] - 1Password for managing authentication to our various online services
   * [[Domain Management|ITServiceDNS]] - Domain name registration and DNS services
@@ -82,4 +79,4 @@ Links to [[other pages within this wiki|DocsConstitution]] will appear normally,
     * [[Events and Campaigns|Events-And-Campaigns]] - how to create an event and send an email campaign
   * [[Data backups|ITServiceBackups]] - TODO: do we even have anything?
 * Other services
-  * [[PO Box|ServicePOBox]]
+  * [[PO Box|PO-box]]
