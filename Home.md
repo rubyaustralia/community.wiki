@@ -9,23 +9,6 @@ Links to [[other pages within this wiki|DocsConstitution]] will appear normally,
 * [[Committee]]
 * [[Sponsors]]
 * [[Communication]]
-* [[Internal IT Services|ITServicesList]] - all IT services we actively use
-  * [[1Password|ITService1Password]] - 1Password for managing authentication to our various online services
-  * [[Domain Management|ITServiceDNS]] - Domain name registration and DNS services
-  * [[GitHub|ITServiceGitHub]] - code hosting; meetup topics; committee issue tracking & project management
-  * [[Google Apps|ITServiceGoogleApps]] - Google Workspace for Nonprofits
-  * [[Google Groups|ITServiceGoogleGroups]] - Google Groups for Ruby Australia
-  * [[Heroku|ITServiceHeroku]] - web hosting
-  * [[Slack|ITServiceSlack]] - online community discussions
-  * [[Social Media|ITServiceSocialMedia]] - our various social media accounts: LinkedIn, Instagram, FB, Twitter
-  * [[YouTube|ITServiceYouTube]] - video recordings from RubyConf AU and some of our meetups
-  * [[Xero|ITServiceXero]] - financials+accounting for Ruby AU
-  * [[Zoom|ITServiceZoom]] - virtual meeting service (used for meetups, committee, bookclub, meditation)
-  * [[Email Management|ITServiceEmail]] - addresses; aliases; mail lists
-  * [[Website Management|Websites]] - how to manage site deployment and updates
-    * [Ruby AU](https://github.com/rubyaustralia/committee/wiki/Websites#ruby-australia-website)
-    * [RubyConf AU](https://github.com/rubyaustralia/committee/wiki/Websites#rubyconf-au-website)
-    * [[Events and Campaigns|Events-And-Campaigns]] - how to create an event and send an email campaign
-  * [[Data backups|ITServiceBackups]] - TODO: do we even have anything?
+* [[IT Services|ITServicesList]] - all IT services we actively use
 * Other services
   * [[PO Box|PO-box]]

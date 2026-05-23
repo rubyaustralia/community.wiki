@@ -29,3 +29,20 @@ See [[Google Groups|GoogleGroups]].
 ## Slack
 
 ## Zoom
+
+  * [[1Password]] - 1Password for managing authentication to our various online services
+  * [[Domain Management|ITServiceDNS]] - Domain name registration and DNS services
+  * [[GitHub|ITServiceGitHub]] - code hosting; meetup topics; committee issue tracking & project management
+  * [[Google Apps|ITServiceGoogleApps]] - Google Workspace for Nonprofits
+  * [[Google Groups|GoogleGroups]] - Google Groups for Ruby Australia
+  * [[Heroku|ITServiceHeroku]] - web hosting
+  * [[Slack|ITServiceSlack]] - online community discussions
+  * [[Social Media|ITServiceSocialMedia]] - our various social media accounts: LinkedIn, Instagram, FB, Twitter
+  * [[YouTube|ITServiceYouTube]] - video recordings from RubyConf AU and some of our meetups
+  * [[Xero|ITServiceXero]] - financials+accounting for Ruby AU
+  * [[Zoom|ITServiceZoom]] - virtual meeting service (used for meetups, committee, bookclub, meditation)
+  * [[Email Management|ITServiceEmail]] - addresses; aliases; mail lists
+  * [[Website Management|Websites]] - how to manage site deployment and updates
+    * [Ruby AU](https://github.com/rubyaustralia/community/wiki/Websites#ruby-australia-website)
+    * [RubyConf AU](https://github.com/rubyaustralia/community/wiki/Websites#rubyconf-au-website)
+    * [[Events and Campaigns|Events-And-Campaigns]] - how to create an event and send an email campaign
