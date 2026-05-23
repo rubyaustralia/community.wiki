@@ -9,8 +9,6 @@ Links to [[other pages within this wiki|DocsConstitution]] will appear normally,
 * [[Committee]]
 * [[Sponsors]]
 * [[Communication]]
-    * [[Blogging]] - guidelines for posting news on ruby.org.au
-    * [[Websites]]
 * [[Internal IT Services|ITServicesList]] - all IT services we actively use
   * [[1Password|ITService1Password]] - 1Password for managing authentication to our various online services
   * [[Domain Management|ITServiceDNS]] - Domain name registration and DNS services
