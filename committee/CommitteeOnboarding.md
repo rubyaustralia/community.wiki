@@ -2,23 +2,23 @@
 
 ## tl;dr 
 
-- Check you have access to [#org-committee](https://rubyau.slack.com/archives/G04HZJS1S) on the RubyAU Slack and the [Committee team](https://github.com/orgs/rubyaustralia/teams/committee) on GitHub - reach out to the President or Secretary if you don't.
-- Add your profile to the [Committee Members](https://ruby.org.au/committee-members) section of [ruby.org.au](https://ruby.org.au) - see [[Adding Yourself to the Website|Adding-Yourself-to-the-Website]].
+- Check you have access to [#org-committee &nearr;](https://rubyau.slack.com/archives/G04HZJS1S) on the RubyAU Slack and the [Committee team 🔒](https://github.com/orgs/rubyaustralia/teams/committee) on GitHub - reach out to the President or Secretary if you don't.
+- Add your profile to the [Committee Members &nearr;](https://ruby.org.au/committee-members) section of [ruby.org.au &nearr;](https://ruby.org.au) - see [Adding Yourself to the Website 🔒](https://github.com/rubyaustralia/committee/wiki/Adding-Yourself-to-the-Website).
 
 ## Welcome to the committee!
 
 > The founding purpose of Ruby Australia is to further the use and adoption of the Ruby programming language in Australia and to support and encourage a vibrant community around the language and related technologies.
 
-#### First guideline: WE ARE NICE (MINSWAN)
-MINSWAN ‘Matz is nice so we are nice'
+#### First guideline: WE ARE NICE (MINASWAN)
+‘Matz is nice and so we are nice'.
 #### Second guideline: WE ARE OPEN
-Ruby Australia is designed to be an open organisation
+Ruby Australia is designed to be an open organisation.
 #### Third guideline:  WE ARE LEAN
-Don’t over engineer solutions
+Don’t over engineer solutions.
 #### Fourth guideline:  WE ACT FOR THE GREATER GOOD
-Take a long term view and approach
+Take a long term view and approach.
 #### Fifth guideline: WE ARE HAPPY
-Like ruby we exist for the furtherment of ‘programmer happiness’. 
+Like Ruby, we exist for the furtherment of ‘programmer happiness’. 
 
 ## Welcome!
 
@@ -57,9 +57,7 @@ Use the above template so they know to complete all tasks
 - [ ] Confirm if any documentation about your role needs to be updated
 
 
-Individual Roles
-
-
+## Individual Roles
 
 ## President
 
