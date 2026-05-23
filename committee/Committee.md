@@ -1,13 +1,13 @@
 ## Committee Onboarding
-[[CommiteeOnboarding]]
+[[Onboarding|CommitteeOnboarding]]
 
 ## Committee Roles
-[[CommitteeCommunityOutreachLead]]
-[[CommitteeDocumentationLead]]
-[[CommitteeEventsLead]]
-[[CommitteeMeetupsLead]]
-[[CommitteeSecretary]]
-[[CommiteeSponsorshipAcquisitionsLead]]
-[[CommitteeSponsorshipRelationshipManager]]
-[[CommitteeTechnologyLead]]
-[[CommitteeTreasurer]]
+* [[Community Outreach Lead|CommitteeCommunityOutreachLead]]
+* [[Documentation Lead|CommitteeDocumentationLead]]
+* [[Events Lead|CommitteeEventsLead]]
+* [[Meetups Lead|CommitteeMeetupsLead]]
+* [[Secretary|CommitteeSecretary]]
+* [[Sponsorship Acquisitions Lead|CommitteeSponsorshipAcquisitionsLead]]
+* [[Sponsorship Relationship Manager|CommitteeSponsorshipRelationshipManager]]
+* [[Technology Lead|CommitteeTechnologyLead]]
+* [[Treasurer|CommitteeTreasurer]]
