@@ -5,15 +5,6 @@ This wiki is the public-facing documentation for [Ruby Australia &nearr;](https:
 Links to [[other pages within this wiki|DocsConstitution]] will appear normally, while links [elsewhere &nearr;](https://en.wikipedia.org/wiki/Yukihiro_Matsumoto) will be indicated by an arrow. Links to the confidential [Ruby Australia committee wiki 🔒](https://github.com/rubyaustralia/committee/wiki) will be indicated with a lock.
 
 * [[Documents|DocsOfficialDocuments]]
-  * [[Ruby Australia Constitution|DocsConstitution]]
-  * [[Ruby Australia Code Of Conduct|Code of Conduct]]
-  * [[Meetings|DocsCommitteeMeetings]] - what meetings we hold, when and why
-    * [[General Meeting Minutes|DocsGeneralMeetingMinutesList]] - a list of AGM and SGM minutes
-  * [[Government Reporting|DocsGovernmentReporting]]
-    * [[ATO|DocsATO]]
-    * [BAS Quarterly Submission Process 🔒](https://github.com/rubyaustralia/committee/wiki/BAS-Management)
-    * [[Consumer Affairs Victoria|DocsConsumerAffairs]] - what and when we need to submit to CAV
-  * [[Financials]] `#TODO`
 * [[Events]]
   * [RubyConf AU wiki &nearr;](https://github.com/rubyaustralia/rubyconfau2024/wiki)
   * [[How to organise a Ruby Retreat|EventRubyRetreatHowto]]
