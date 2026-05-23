@@ -27,5 +27,5 @@ Links to [[other pages within this wiki|DocsConstitution]] will appear normally,
     * [[Perth|MeetupPerth]]
     * [[Sydney|MeetupSydney]]
   * [[Other events|EventsOther]]
-  * [Email campaigns for events 🔒](https://github.com/rubyaustralia/committee/wiki/Events-And-Campaigns)
+  * [[Email campaigns for events\Events-And-Campaigns]]
 * [[Committee]]
