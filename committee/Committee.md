@@ -6,6 +6,7 @@
 * [[Documentation Lead|CommitteeDocumentationLead]]
 * [[Events Lead|CommitteeEventsLead]]
 * [[Meetups Lead|CommitteeMeetupsLead]]
+* [[Mentored Contributions Coordinator|Mentored-Contributions-Coordinator]]
 * [[Secretary|CommitteeSecretary]]
 * [[Sponsorship Acquisitions Lead|CommitteeSponsorshipAcquisitionsLead]]
 * [[Sponsorship Relationship Manager|CommitteeSponsorshipRelationshipManager]]
