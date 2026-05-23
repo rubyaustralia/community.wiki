@@ -1,10 +1,10 @@
 ### Navigation
 
 * [[Home]]
+* [[Committee]]
+* [[Communication]]
 * [[Documents|DocsOfficialDocuments]]
 * [[Events]]
-* [[Committee]]
-* [[Sponsors]]
-* [[Communication]]
 * [[IT Services|ITServicesList]]
 * [[Other Services|OtherServices]]
+* [[Sponsors]]
