@@ -23,6 +23,7 @@ Meetups don't _have_ to have an organiser if you can't find a volunteer.  It jus
 
 ### Support Meetups
 
+* [[Add Meetup Organizers to Slack Group|AddToSlackGroup]]
 * Support Melbourne to run 9 Meetups a year
 * Support Sydney to run 9 Meetups a year
 * Support Perth to run 5 Meetups a year
