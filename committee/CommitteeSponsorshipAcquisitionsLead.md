@@ -1,4 +1,4 @@
-## Sponsorship Acquisitions Lead
+# Sponsorship Acquisitions Lead
 
 Ongoing expectations
 
@@ -23,4 +23,3 @@ In tandem with Sponsorship Acquisitions Lead set the Ruby Australia Prospectus
 Useful info: 
 
 It may be useful to have contacts in each city available to meet with potential sponsors. The more ways you can get community members to list their companies, the more potential sponsors we can identify. 
-

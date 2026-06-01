@@ -1,4 +1,4 @@
-## Community Outreach Lead
+# Community Outreach Lead
 
 Ongoing expectations
 
@@ -22,4 +22,4 @@ The Community Outreach Lead has authority over the processes and content of the 
 
 Useful info: 
 
-Finding a social media active member of the Ruby Australia community who's keen to use the Ruby Australia accounts will be useful. 
+Finding a social media active member of the Ruby Australia community who's keen to use the Ruby Australia accounts will be useful.

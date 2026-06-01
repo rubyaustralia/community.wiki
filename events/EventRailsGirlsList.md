@@ -1,0 +1,3 @@
+# RailsGirls Events
+
+Coming soon.

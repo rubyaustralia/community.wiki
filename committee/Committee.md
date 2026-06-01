@@ -1,3 +1,5 @@
+# Committee
+
 ## Committee Onboarding
 * [[Committee Basics|CommitteeBasics]]
 * [[Onboarding|CommitteeOnboarding]]

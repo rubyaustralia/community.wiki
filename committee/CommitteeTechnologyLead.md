@@ -1,4 +1,4 @@
-## Technology Lead
+# Technology Lead
 
 Ongoing expectations
 

@@ -1,3 +1,5 @@
+# Mentored Contributions Coordinator
+
 This page documents how to run the Ruby Australia [Mentored Contributions Program](https://ruby.org.au/mentored_contributions). It is written for the next coordinator. Public-facing information about the program lives on the Ruby Australia website; this page covers only what an operator needs to know.
 
 The program has recently completed a trial phase. Administration is deliberately light. Where this page describes a "process" that is really just "the current coordinator does this in their head", it says so honestly.

@@ -1,3 +1,5 @@
+# Google Groups
+
 Google Groups is used to provide access to a multitude of Google based resources at once. 
 
 When an email is sent to a Google group, it is also sent to all of the members as well. 

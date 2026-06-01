@@ -1,3 +1,5 @@
+# Events and Campaigns
+
 Committee members can manage events and campaigns through the website.
 
 Currently, events (the model `RsvpEvent`) can only be created via a Rails console, like so:

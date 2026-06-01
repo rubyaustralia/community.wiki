@@ -1,4 +1,4 @@
-## Sponsorship Relationship Manager
+# Sponsorship Relationship Manager
 
 Ongoing expectations
 

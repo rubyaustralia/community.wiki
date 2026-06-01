@@ -1,0 +1,3 @@
+# RailsGirls
+
+Coming soon.
