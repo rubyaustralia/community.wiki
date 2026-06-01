@@ -5,18 +5,26 @@
 * [[Onboarding|CommitteeOnboarding]]
 
 ## Committee Roles
+#### Constitutional Roles
+* [[President|CommitteePresident]]
+* [[Vice President|CommitteeVicePresident]]
+* [[Secretary|CommitteeSecretary]]
+* [[Treasurer|CommitteeTreasurer]]
+
+#### General Member Committee Roles
+* [[General Members|CommitteeGeneralMember]]
+
+A General Member is expected to maintain a portfolio. 
 * [[Community Outreach Lead|CommitteeCommunityOutreachLead]]
 * [[Diversity Lead|CommitteeDiversityLead]]
 * [[Documentation Lead|CommitteeDocumentationLead]]
 * [[Events Lead|CommitteeEventsLead]]
-* [[General Members|CommitteeGeneralMember]]
 * [[Meetups Lead|CommitteeMeetupsLead]]
 * [[Mentored Contributions Coordinator|Mentored-Contributions-Coordinator]]
-* [[President|CommitteePresident]]
-* [[Secretary|CommitteeSecretary]]
 * [[Sponsorship Acquisitions Lead|CommitteeSponsorshipAcquisitionsLead]]
 * [[Sponsorship Relationship Manager|CommitteeSponsorshipRelationshipManager]]
 * [[Technology Lead|CommitteeTechnologyLead]]
-* [[Treasurer|CommitteeTreasurer]]
-* [[Vice President|CommitteeVicePresident]]
+
+### Historical Information
+
 * [[Historical List of Committee Members|CommitteeMembersHistoryList]]
