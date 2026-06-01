@@ -1,6 +1,6 @@
 # Ruby Australia Association Rules
 
-Sourced from `https://github.com/rubyaustralia/ruby_au/blob/main/app/documents/constitution.markdown` (ref [cc7fbb1](https://github.com/rubyaustralia/ruby_au/commit/cc7fbb16f89e46bb3ebffdcaf0c89d1f2711a867))
+Sourced from `https://github.com/rubyaustralia/ruby_au/blob/main/app/documents/constitution.markdown` (ref [cc7fbb1 &nearr;](https://github.com/rubyaustralia/ruby_au/commit/cc7fbb16f89e46bb3ebffdcaf0c89d1f2711a867))
 
 ## Part 1—Preliminary
 

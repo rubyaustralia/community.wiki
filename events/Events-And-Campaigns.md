@@ -11,7 +11,7 @@ RsvpEvent.create(
 )
 ```
 
-From there, email campaigns can be created and edited in [the web interface &nearr;](https://ruby.org.au/admin/campaigns) (only by users who are flagged as committee). Email campaigns can be previewed through the browser, and past campaigns can also be accessed (albeit through URL tweaking) to see their Markdown copy. For example: https://ruby.org.au/admin/campaigns/2/edit
+From there, email campaigns can be created and edited in [the web interface &nearr;](https://ruby.org.au/admin/campaigns) (only by users who are flagged as committee). Email campaigns can be previewed through the browser, and past campaigns can also be accessed (albeit through URL tweaking) to see their Markdown copy. For example: [https://ruby.org.au/admin/campaigns/2/edit &nearr;](https://ruby.org.au/admin/campaigns/2/edit)
 
 You can see in existing campaign markup that `{{ rsvp_links }}` is used - this is translated to Yes/No links for members to RSVP for events.
 

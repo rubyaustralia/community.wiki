@@ -38,7 +38,7 @@ Use the above template so they know to complete all tasks
 - [ ] Confirm you have Zoom to join the committee meeting
 - [ ] Confirm your slack handle has been added to @rubyau_committee in Slack
 - [ ] Confirm your slack handle has been added to relevant Slack channels for your role
-- [ ] Submit a PR to github.com/rubyaustralia/ruby_au adding you to [the committee page](https://ruby.org.au/committee-members)
+- [ ] Submit a PR to github.com/rubyaustralia/ruby_au adding you to [the committee page &nearr;](https://ruby.org.au/committee-members)
   - Include: full name, summary, any link and profile photo
 
 ### Week 1
@@ -122,8 +122,8 @@ Use the above template so they know to complete all tasks
 
 
 This article has been generated from 
-- https://forum.ruby.org.au/t/committee-member-welcome-guide/179
-- https://trello.com/b/hPYvPil1/committee-member-onboarding
-- https://docs.google.com/document/d/1-ZE0JzSQ5yFDsiTs_FWBum3Zt1WbqhA7QnZW-FR9NSo/edit?tab=t.0#heading=h.2toqpt1pq9ej
+- [https://forum.ruby.org.au/t/committee-member-welcome-guide/179 &nearr;](https://forum.ruby.org.au/t/committee-member-welcome-guide/179)
+- [https://trello.com/b/hPYvPil1/committee-member-onboarding &nearr;](https://trello.com/b/hPYvPil1/committee-member-onboarding)
+- [https://docs.google.com/document/d/1-ZE0JzSQ5yFDsiTs_FWBum3Zt1WbqhA7QnZW-FR9NSo/edit?tab=t.0#heading=h.2toqpt1pq9ej &nearr;](https://docs.google.com/document/d/1-ZE0JzSQ5yFDsiTs_FWBum3Zt1WbqhA7QnZW-FR9NSo/edit?tab=t.0#heading=h.2toqpt1pq9ej)
 
 Confirm if it's been set up as a Github Issues template on rubyaustralia/committee

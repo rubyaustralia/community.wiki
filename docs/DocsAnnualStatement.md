@@ -7,7 +7,7 @@ The Ruby AU constitution stipulates that our Financial Year runs in accordance w
 
 Ruby AU presently has total annual revenue below $500K, and so we are considered a "Tier 1 Association" (as per 1 July 2024 legal reforms).
 
-The Statement must be lodged online using the [`myCAV` portal/tool](https://www.consumer.vic.gov.au/mycav/sign-in).
+The Statement must be lodged online using the [`myCAV` portal/tool &nearr;](https://www.consumer.vic.gov.au/mycav/sign-in).
 
 ## Statement Information
 The Annual Statement ("Statement") needs to include:
@@ -38,20 +38,20 @@ The Secretary, when submitting the Statement, will be asked to agree to the foll
 * I acknowledge that Consumer Affairs Victoria will accept this communication as containing my signature for the purposes of the Electronic Transactions (Victoria) Act 2000.
 
 ## Fees and Penalties
-Be aware that financial penalties may be levied on an incorporated association for overdue lodgement of the Statement. While Ruby AU has (on past occasions) lodged overdue Statements without penalty, it should not be assumed that will always be the case, and every effort should be made to lodge the Statement as soon as practicable after the AGM. See [Penalties for incorporated associations](https://www.consumer.vic.gov.au/clubs-and-fundraising/incorporated-associations/penalties) for more info.
+Be aware that financial penalties may be levied on an incorporated association for overdue lodgement of the Statement. While Ruby AU has (on past occasions) lodged overdue Statements without penalty, it should not be assumed that will always be the case, and every effort should be made to lodge the Statement as soon as practicable after the AGM. See [Penalties for incorporated associations &nearr;](https://www.consumer.vic.gov.au/clubs-and-fundraising/incorporated-associations/penalties) for more info.
 
 The committee (and in particular, the Secretary) should be aware of the following:
 * Lodge Annual Statement with CAV - $49.00
 * Applications for Extension of Time - $40.80
 * Penalty for late lodgement - 1 penalty unit; $197.59 (for FY24/25 but indexed each FY)
 
-Figures accurate as of 14 February 2025; see [List of CAV Fees and Forms](https://www.consumer.vic.gov.au/clubs-and-fundraising/incorporated-associations/fees-and-forms).
+Figures accurate as of 14 February 2025; see [List of CAV Fees and Forms &nearr;](https://www.consumer.vic.gov.au/clubs-and-fundraising/incorporated-associations/fees-and-forms).
 
 ## Lodgement Extension
-Should it is known that the Statement will need to be lodged late (or the AGM needs to be held after 30 November), an "Application for extension of time" form should be lodged with CAV. Note that this *must* be done before the Statement is actually past the CAV Due Date (i.e. before 30 December). Get the ([Application for extension of time](https://www.consumer.vic.gov.au/clubs-and-fundraising/incorporated-associations/running-an-incorporated-association/annual-reporting/lodging-an-annual-statement)) form from the CAV website. (Note that there is also a fee for this extension - see section above.)
+Should it is known that the Statement will need to be lodged late (or the AGM needs to be held after 30 November), an "Application for extension of time" form should be lodged with CAV. Note that this *must* be done before the Statement is actually past the CAV Due Date (i.e. before 30 December). Get the ([Application for extension of time &nearr;](https://www.consumer.vic.gov.au/clubs-and-fundraising/incorporated-associations/running-an-incorporated-association/annual-reporting/lodging-an-annual-statement)) form from the CAV website. (Note that there is also a fee for this extension - see section above.)
 
 ## Expected Timeline
-There are a number of factors that need to be considered in determining when an AGM should be scheduled; guidance from [CAV is provided on how to prepare for an AGM](https://www.consumer.vic.gov.au/clubs-and-fundraising/incorporated-associations/running-an-incorporated-association/annual-reporting/step-by-step-summary). In summary, CAV gives the following guidance:
+There are a number of factors that need to be considered in determining when an AGM should be scheduled; guidance from [CAV is provided on how to prepare for an AGM &nearr;](https://www.consumer.vic.gov.au/clubs-and-fundraising/incorporated-associations/running-an-incorporated-association/annual-reporting/step-by-step-summary). In summary, CAV gives the following guidance:
 1. After EOFY, prepare financial statements for past FY
 1. Committee considers financial statements
 1. Two Committee members certify the financial statements with a signed certificate
@@ -66,7 +66,7 @@ Consequently, the following is suggested as a guide for scheduling the Ruby AU A
     * Depending on the timing of the Retreat, the AGM can be scheduled during the Retreat as a hybrid event (both online and in-person), or as a separate event online
     * Once the AGM is scheduled, the Secretary should advise the Committee of other expected timeframes (in conjunction with the rest of this guide)
     * Ideally, the timeline events outlined below would also be scheduled in an organisation-level calendar
-* 1 June - Treasurer to contact 3rd party accountants and advise expected date for delivery of Financial Statement - requirements for what must be included in the Financial Statement can be found on the [CAV Annual Reporting](https://www.consumer.vic.gov.au/clubs-and-fundraising/incorporated-associations/running-an-incorporated-association/annual-reporting/financial-statements-and-auditing) page (see Preparing financial statements)
+* 1 June - Treasurer to contact 3rd party accountants and advise expected date for delivery of Financial Statement - requirements for what must be included in the Financial Statement can be found on the [CAV Annual Reporting &nearr;](https://www.consumer.vic.gov.au/clubs-and-fundraising/incorporated-associations/running-an-incorporated-association/annual-reporting/financial-statements-and-auditing) page (see Preparing financial statements)
 * 30 June - Ruby AU EOFY (End of Financial Year)
 * 1 July - start of "new" Ruby AU Financial Year
 * 1 August - expected date for delivery of Financial Statement
@@ -97,7 +97,7 @@ Consequently, the following is suggested as a guide for scheduling the Ruby AU A
         * Secretary to record any resolution(s) about the Financial Statement in the AGM Minutes
         * If a new Secretary is elected at the AGM, the outgoing Secretary (as part of handover and onboarding) should work with the new Secretary to ensure that the rest of this process is handled and completed ASAP after the AGM
 * After AGM:
-    * A submission certificate ([Submission of Financial Statement at AGM](https://www.consumer.vic.gov.au/clubs-and-fundraising/incorporated-associations/running-an-incorporated-association/annual-reporting/financial-statements-and-auditing)) must be signed by one Committee member after the AGM to verify that the Financial Statement was formally submitted at the AGM
+    * A submission certificate ([Submission of Financial Statement at AGM &nearr;](https://www.consumer.vic.gov.au/clubs-and-fundraising/incorporated-associations/running-an-incorporated-association/annual-reporting/financial-statements-and-auditing)) must be signed by one Committee member after the AGM to verify that the Financial Statement was formally submitted at the AGM
     * This certificate does not need to be lodged with CAV, but must be kept on record by the Secretary
 * 30 November - Ruby AU constitution stipulates that the AGM must be held within 5 months of the end of the Financial Year; as such, 30 November is the last allowable date for the AGM to be held
 * 30 December - "due date for lodgement" of Statement according to CAV. (Note that CAV do not know when we schedule our AGM for - this is simply 1 month after the final date that our AGM can be held)

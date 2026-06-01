@@ -2,7 +2,7 @@
 
 Note: To complete this task you must be a Slack admin who is part of the same group. 
 
-Go to https://rubyau.slack.com/admin/user_groups
+Go to [https://rubyau.slack.com/admin/user_groups &nearr;](https://rubyau.slack.com/admin/user_groups)
 
 - Select Edit User Groups
 - Locate the group

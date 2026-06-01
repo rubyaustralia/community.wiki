@@ -43,6 +43,6 @@ See [[Google Groups|GoogleGroups]].
   * [[Zoom|ITServiceZoom]] - virtual meeting service (used for meetups, committee, bookclub, meditation)
   * [[Email Management|ITServiceEmail]] - addresses; aliases; mail lists
   * [[Website Management|Websites]] - how to manage site deployment and updates
-    * [Ruby AU](https://github.com/rubyaustralia/community/wiki/Websites#ruby-australia-website)
-    * [RubyConf AU](https://github.com/rubyaustralia/community/wiki/Websites#rubyconf-au-website)
+    * [[Ruby AU|Websites#ruby-australia-website]]
+    * [[RubyConf AU|Websites#rubyconf-au-website]]
     * [[Events and Campaigns|Events-And-Campaigns]] - how to create an event and send an email campaign

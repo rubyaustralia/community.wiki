@@ -22,7 +22,7 @@ Reminder: As Secretary, you will be given administrative access to a number of s
 * #TODO: If/when you are comfortable performing administration on GitHub, you should be granted admin access; #TODO: adding new committee members to Committee Team [https://github.com/orgs/rubyaustralia/teams 🔒]
 
 ### Slack
-* [Aside: If you somehow have managed to become Secretary while not yet having an account on the Ruby AU Slack, you should arrange an account as a matter of urgency; sign up here: https://www.ruby.org.au/slack ]
+* [Aside: If you somehow have managed to become Secretary while not yet having an account on the Ruby AU Slack, you should arrange an account as a matter of urgency; sign up here: [https://www.ruby.org.au/slack &nearr;](https://www.ruby.org.au/slack) ]
 * You'll need someone to give you access to the #committee channel - 
 * Other channels may also be relevant and will depend on what portfolio you become responsible for.
 * (For long-time Slack users) As Secretary, you may be invited to take on a "Workspace Admin" role. If you accept, you will be added to the #admins channel.
@@ -34,7 +34,7 @@ Reminder: As Secretary, you will be given administrative access to a number of s
 * Choose your email carefully; there's no easy way to change your email afterwards!
 * Using a personal email address should be fine; using it to access to CAV is infrequent
 * Recommendation: save your CAV password info somewhere that's *not* the Secretary Vault in 1Password (which is one reason why you're doing this _before_ setting up 1Password)
-* Go to the "Link to an organisation": https://www.consumer.vic.gov.au/mycav/link-organisation
+* Go to the "Link to an organisation": [https://www.consumer.vic.gov.au/mycav/link-organisation &nearr;](https://www.consumer.vic.gov.au/mycav/link-organisation)
 * Search for "Ruby Australia", and click "Search for your Association"
 * myCAV site should return a result "RUBY AUSTRALIA INC A0056643H"
 * Click on "Link to RUBY AUSTRALIA INC" to confirm yourself as the new Secretary
@@ -77,7 +77,7 @@ Reminder: As Secretary, you will be given administrative access to a number of s
   * This is a Gmail account, since we have a (free) Google Workspace for Nonprofits instance
   * For now, focus on getting access to the Secretary email (broader admin access to the Google Workspace admin interface will come later and isn't urgent)
   * While you can just use Gmail in a browser, recommend you consider using a desktop-based mail client for Secretary email
-    * If you already have an email client of choice (MUA), using a different client is not a bad idea - while most browsers have adopted the concept of "profiles", few mail clients offer the same functionality. So consider using either a different mail client, or one that supports user profiles (eg. [Thunderbird](https://support.mozilla.org/en-US/kb/using-multiple-profiles)).
+    * If you already have an email client of choice (MUA), using a different client is not a bad idea - while most browsers have adopted the concept of "profiles", few mail clients offer the same functionality. So consider using either a different mail client, or one that supports user profiles (eg. [Thunderbird &nearr;](https://support.mozilla.org/en-US/kb/using-multiple-profiles)).
     * When using Gmail with a MUA client app, you'll be accessing Gmail via the IMAP protocol.
   * You may also consider setting up some sort of notification app for when you have new mail in the Secretary account - this might be native to your email MUA, but if you don't have that app always open, a notification tool can be useful.
 
@@ -85,26 +85,26 @@ Reminder: As Secretary, you will be given administrative access to a number of s
 * Connecting Up
   * This is a service that provides access to `discounted IT products and services for non-for-profits`
   * We already have an account with them; details in 1Password
-  * Sign in: https://www.connectingup.org/user/login
+  * Sign in: [https://www.connectingup.org/user/login &nearr;](https://www.connectingup.org/user/login)
   * Check if the "User Details" need to be updated (at present, the full name is "Secretary Ruby Australia", but might need to change that if they want a real name associated with the account).
 
 
-Several sections from here where you could pull inspiration: https://wiki.ucc.asn.au/HowToCommittee/Secretary#Scripts
+Several sections from here where you could pull inspiration: [https://wiki.ucc.asn.au/HowToCommittee/Secretary#Scripts &nearr;](https://wiki.ucc.asn.au/HowToCommittee/Secretary#Scripts)
 
 
 #### WIP content
 After Meeting
 
 # record minutes
-- Add a new link to https://github.com/rubyaustralia/committee/wiki/DocsCommitteeMinutesList 
+- Add a new link to [https://github.com/rubyaustralia/committee/wiki/DocsCommitteeMinutesList 🔒](https://github.com/rubyaustralia/committee/wiki/DocsCommitteeMinutesList)
 - click on the link to create a new document
-- Copy the content from https://github.com/rubyaustralia/committee/wiki/CommitteeAgenda into the new document
+- Copy the content from [https://github.com/rubyaustralia/committee/wiki/CommitteeAgenda 🔒](https://github.com/rubyaustralia/committee/wiki/CommitteeAgenda) into the new document
 - make updates to the content wherever there is a `#FIXME` after meeting comments (and remove the comments)
-- Add action items to https://github.com/rubyaustralia/committee/issues/179
+- Add action items to [https://github.com/rubyaustralia/committee/issues/179 &nearr;](https://github.com/rubyaustralia/committee/issues/179)
 
 
 Before Meeting
 
-- replace the content in  with the content from https://github.com/rubyaustralia/committee/wiki/DocsCommitteeMinutesTemplate
+- replace the content in  with the content from [https://github.com/rubyaustralia/committee/wiki/DocsCommitteeMinutesTemplate 🔒](https://github.com/rubyaustralia/committee/wiki/DocsCommitteeMinutesTemplate)
 - update the details wherever there is a `#FIXME` before meeting comment (and remove the comment)
 - post link in slack and ask people to add reports

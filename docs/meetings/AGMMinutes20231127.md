@@ -55,7 +55,7 @@ Composition of Outgoing Committee - :checkered_flag: indicates position up for e
 
 * Ratify accuracy of minutes from prior SGM
 * 2022 AGM minutes ratified accurate at prior SGM
-* [2023 SGM minutes](https://forum.ruby.org.au/t/ruby-australia-special-general-meeting-sgm-minutes-may-2023/1374) from 2023.05.22:
+* [2023 SGM minutes &nearr;](https://forum.ruby.org.au/t/ruby-australia-special-general-meeting-sgm-minutes-may-2023/1374) from 2023.05.22:
    * Minutes ratified as accurate (by count of hands); abstentions but no dissenting votes
 
 ### Reports

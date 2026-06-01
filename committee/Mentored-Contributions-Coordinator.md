@@ -1,6 +1,6 @@
 # Mentored Contributions Coordinator
 
-This page documents how to run the Ruby Australia [Mentored Contributions Program](https://ruby.org.au/mentored_contributions). It is written for the next coordinator. Public-facing information about the program lives on the Ruby Australia website; this page covers only what an operator needs to know.
+This page documents how to run the Ruby Australia [Mentored Contributions Program &nearr;](https://ruby.org.au/mentored_contributions). It is written for the next coordinator. Public-facing information about the program lives on the Ruby Australia website; this page covers only what an operator needs to know.
 
 The program has recently completed a trial phase. Administration is deliberately light. Where this page describes a "process" that is really just "the current coordinator does this in their head", it says so honestly.
 
@@ -12,8 +12,8 @@ Before doing anything else:
 
 1. Get the President (`president@ruby.org.au`) to share the registration form and responses spreadsheet with you (see [Systems](#systems) below).
 2. Open the Google Form responses page, click the three-dot menu, and select **Get email notifications for new responses**. Without this, registrations will silently land in the spreadsheet and you won't know.
-3. Get added as an admin to the Ruby Australia [Admin Dashboard](https://ruby.org.au/admin/dashboard) so you can verify members.
-4. Get added as a Slack admin at https://rubyau.slack.com/admin so you can verify Slack membership and manage the `#mentored-contributions` channel.
+3. Get added as an admin to the Ruby Australia [Admin Dashboard &nearr;](https://ruby.org.au/admin/dashboard) so you can verify members.
+4. Get added as a Slack admin at [https://rubyau.slack.com/admin &nearr;](https://rubyau.slack.com/admin) so you can verify Slack membership and manage the `#mentored-contributions` channel.
 5. Read through the Assignments sheet to see who is currently matched.
 6. Introduce yourself in `#mentored-contributions` on Slack.
 7. Send a short note to each currently active mentor letting them know you've taken over and how to reach you.
@@ -26,33 +26,33 @@ Everything the program runs on. For each: what it is, where it lives, and who ow
 
 ### Registration form (Google Form)
 
-- **URL (public):** https://ruby.org.au/mentored-contributions-form (embedded on the Ruby Australia site)
-- **URL (admin):** https://docs.google.com/forms/d/171BRlOmE7GkN-Bi0_hK03QPekjx1sdKQLPbeCXTn3B0/edit
+- **URL (public):** [https://ruby.org.au/mentored-contributions-form &nearr;](https://ruby.org.au/mentored-contributions-form) (embedded on the Ruby Australia site)
+- **URL (admin):** [https://docs.google.com/forms/d/171BRlOmE7GkN-Bi0_hK03QPekjx1sdKQLPbeCXTn3B0/edit &nearr;](https://docs.google.com/forms/d/171BRlOmE7GkN-Bi0_hK03QPekjx1sdKQLPbeCXTn3B0/edit)
 - **Owner:** the Ruby Australia President (`president@ruby.org.au`). Ask them to share editor access with you.
 - **Notifications:** opt-in per editor. Turn this on (see Your First Week, step 2).
 
 ### Responses spreadsheet (Google Sheet)
 
-- **URL:** https://docs.google.com/spreadsheets/d/1sI1eAEIk5Iw-P4b2Db_mGGmSzJP9on4kq0P5SyKpzGE/edit
+- **URL:** [https://docs.google.com/spreadsheets/d/1sI1eAEIk5Iw-P4b2Db_mGGmSzJP9on4kq0P5SyKpzGE/edit &nearr;](https://docs.google.com/spreadsheets/d/1sI1eAEIk5Iw-P4b2Db_mGGmSzJP9on4kq0P5SyKpzGE/edit)
 - **Sheets:**
   - **Form Responses** — one row per submission. Columns mirror the form questions.
   - **Assignments** — two columns: "Mentor name" and "Mentee name". The source of truth for who is currently paired.
 
 ### Ruby Australia Admin Dashboard
 
-- **URL:** https://ruby.org.au/admin/dashboard
+- **URL:** [https://ruby.org.au/admin/dashboard &nearr;](https://ruby.org.au/admin/dashboard)
 - **Used for:** verifying that a registrant is a Ruby Australia member (User Management section).
 
 ### Slack
 
-- **Workspace admin:** https://rubyau.slack.com/admin — used to verify Slack membership.
+- **Workspace admin:** [https://rubyau.slack.com/admin &nearr;](https://rubyau.slack.com/admin) — used to verify Slack membership.
 - **`#mentored-contributions`** — the program's home channel. For program announcements, recognition, and general questions.
 - **`#org-web`** — the channel that maintains the Ruby Australia website repo. Mentors are directed here when they need clarity on the scope of a coding task.
 
 ### GitHub
 
-- **Project board:** https://github.com/orgs/rubyaustralia/projects/14 — where contribution issues are surfaced for mentees.
-- **Primary repo:** https://github.com/rubyaustralia/ruby_au — the Ruby Australia website, where most current contribution tasks live.
+- **Project board:** [https://github.com/orgs/rubyaustralia/projects/14 &nearr;](https://github.com/orgs/rubyaustralia/projects/14) — where contribution issues are surfaced for mentees.
+- **Primary repo:** [https://github.com/rubyaustralia/ruby_au &nearr;](https://github.com/rubyaustralia/ruby_au) — the Ruby Australia website, where most current contribution tasks live.
 
 ### Email
 
@@ -74,9 +74,9 @@ See [Templates → Acknowledgement of registration](#acknowledgement-of-registra
 
 Check the registrant:
 
-- is a registered Ruby Australia member (via the [Admin Dashboard](https://ruby.org.au/admin/dashboard) → User Management),
+- is a registered Ruby Australia member (via the [Admin Dashboard &nearr;](https://ruby.org.au/admin/dashboard) → User Management),
 - has supplied an active and valid GitHub account,
-- has joined the Ruby Australia Slack (via [Slack admin](https://rubyau.slack.com/admin).
+- has joined the Ruby Australia Slack (via [Slack admin &nearr;](https://rubyau.slack.com/admin).
 
 If any of these are missing, assume it's a mistake on our end and give them a chance to clarify or fix it. See [Templates → Verification follow-up](#verification-follow-up).
 
@@ -115,7 +115,7 @@ Currently this is managed informally — the coordinator keeps it in their head.
 
 ### Recognition
 
-Some participants have requested to be publicly recognised for their work. Each month, you should collaborate with the [Community Outreach Lead](https://github.com/rubyaustralia/committee/wiki/CommitteeCommunityOutreachLead) to find ways to highlight participants.
+Some participants have requested to be publicly recognised for their work. Each month, you should collaborate with the [Community Outreach Lead 🔒](https://github.com/rubyaustralia/committee/wiki/CommitteeCommunityOutreachLead) to find ways to highlight participants.
 
 ### Mentor pairing exceptions
 
@@ -143,7 +143,7 @@ Both are fine. Add a row to the Assignments sheet for each pairing.
 
 ### A Code of Conduct concern arises
 
-Escalate to the committee per the [Ruby Australia Code of Conduct](https://ruby.org.au/policies/code-of-conduct). This is not the coordinator's call to make alone.
+Escalate to the committee per the [Ruby Australia Code of Conduct &nearr;](https://ruby.org.au/policies/code-of-conduct). This is not the coordinator's call to make alone.
 
 ### A pull request from a mentee sits unreviewed
 
@@ -337,6 +337,6 @@ Things the trial hasn't yet resolved, or that a future coordinator may want to r
 ## Contacts
 
 - **President:** `president@ruby.org.au` — owns the registration form.
-- **Committee:** see [CommitteeRoles](https://github.com/rubyaustralia/committee/wiki).
+- **Committee:** see [CommitteeRoles 🔒](https://github.com/rubyaustralia/committee/wiki).
 - **`#mentored-contributions` on Slack** — program channel.
 - **`#org-web` on Slack** — for questions about specific issues on the Ruby Australia website repo.
