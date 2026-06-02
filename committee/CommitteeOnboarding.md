@@ -45,6 +45,7 @@ Use the above template so they know to complete all tasks
 
 - [ ] Have a quick scan through ruby.org.au/constitution
 - [ ] Confirm with President if you've been added to the relevant ongoing tasks
+- [ ] Book a call with the previous committee member who had the role you're taking on
 - [ ] Familiarise yourself with the following contact details
 - president@ruby.org.au
 - treasurer@ruby.org.au
