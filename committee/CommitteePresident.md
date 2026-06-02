@@ -60,7 +60,8 @@ Sometimes the best contribution someone can make is to step back to allow others
 
 Sometimes not doing something is better than the alternative. 
 
-Consider having a regular 1 on 1 meeting with each of your committee to see how they're going and how you can support. 
-Consider having a regular 1 on 1 meeting with yourself to review and update this guide.
+Consider having a regular 1 on 1 meetings with each of your committee to see how they're going and how you can support. 
 
-**You will make mistakes. That is okay. **
+Consider having a regular 1 on 1 meetings with yourself to review and update this guide.
+
+### _**You will make mistakes. That is okay.**_
