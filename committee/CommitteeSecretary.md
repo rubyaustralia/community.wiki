@@ -1,3 +1,24 @@
+
+### Committee Meetings
+
+The secretary is responsible for putting together the agenda, taking minutes, and recording any actions from the meeting. The most recent process is: 
+
+#### Before Meeting
+
+- replace the content in  with the content from [https://github.com/rubyaustralia/committee/wiki/DocsCommitteeMinutesTemplate 🔒](https://github.com/rubyaustralia/committee/wiki/DocsCommitteeMinutesTemplate)
+- update the details wherever there is a `#FIXME` before meeting comment (and remove the comment)
+- post link in slack and ask people to add reports
+
+
+
+
+***
+
+***
+
+***
+
+
 # Ruby AU Secretary
 
 This is (an attempt at) a comprehensive document of "howto" be a good Secretary. Over time, there's an expectation that changes in practices, services, technology and legislation will all affect the expected tasks for the Secretary, so this document should be updated by each successive person holding that office.
