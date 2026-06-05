@@ -15,6 +15,8 @@
 * [[General Members|CommitteeGeneralMember]]
 
 A General Member is expected to maintain a portfolio. 
+
+#### Portfolios
 * [[Community Outreach Lead|CommitteeCommunityOutreachLead]]
 * [[Diversity Lead|CommitteeDiversityLead]]
 * [[Documentation Lead|CommitteeDocumentationLead]]
