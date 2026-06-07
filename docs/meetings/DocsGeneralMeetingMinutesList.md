@@ -6,3 +6,5 @@
 * [[2023 Annual General Meeting|AGMMinutes20231127]] (20231127) 
 
 `#TODO: transfer minutes prior to Nov 2023`
+
+A template for General Meetings is located [here](GeneralMeetingAgendaTemplate).
