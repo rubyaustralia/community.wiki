@@ -2,26 +2,29 @@ Ruby Australia - General Meeting
 Date: 18 07 2026
 Time: 16:00 AET
 Location: Hybrid 
+
 - via [Zoom](https://us02web.zoom.us/j/85715953978?pwd=z618OcqA4ywZSp0UU8PgYW4xZ9dGKA.1) and also in-person at Ruby Retreat
+
 Attendees:
-Nick Wolf
-Tarun Mookhey
-Josephine Hall
-Ryan Bigg
-Jack Chen
-Bo Jeanes
-Jupiter Haehn
-Toby Nieboer
-Mark Glossop
-John Sherwood
-Paul Douglas
-Abhijeet Anand
-Dan Nguyen
-Timothy Reen
-Lauren Hennessy
-Pat Allan
-Brendan Weibrecht
-Perryn Fowler
+
+- Nick Wolf
+- Tarun Mookhey
+- Josephine Hall
+- Ryan Bigg
+- Jack Chen
+- Bo Jeanes
+- Jupiter Haehn
+- Toby Nieboer
+- Mark Glossop
+- John Sherwood
+- Paul Douglas
+- Abhijeet Anand
+- Dan Nguyen
+- Timothy Reen
+- Lauren Hennessy
+- Pat Allan
+- Brendan Weibrecht
+- Perryn Fowler
 
 Agenda
 
