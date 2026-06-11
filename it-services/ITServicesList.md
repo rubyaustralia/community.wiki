@@ -35,6 +35,7 @@ See [[Google Groups|GoogleGroups]].
   * [[GitHub|ITServiceGitHub]] - code hosting; meetup topics; committee issue tracking & project management
   * [[Google Apps|ITServiceGoogleApps]] - Google Workspace for Nonprofits
   * [[Google Groups|GoogleGroups]] - Google Groups for Ruby Australia
+
   * [[Heroku|ITServiceHeroku]] - web hosting
   * [[Slack|ITServiceSlack]] - online community discussions
   * [[Social Media|ITServiceSocialMedia]] - our various social media accounts: LinkedIn, Instagram, FB, Twitter
@@ -45,4 +46,5 @@ See [[Google Groups|GoogleGroups]].
   * [[Website Management|Websites]] - how to manage site deployment and updates
     * [[Ruby AU|Websites#ruby-australia-website]]
     * [[RubyConf AU|Websites#rubyconf-au-website]]
+    * [[Ruby Forum|Forum]] - DEPRECIATED forum hosted by discourse
     * [[Events and Campaigns|Events-And-Campaigns]] - how to create an event and send an email campaign
