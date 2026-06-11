@@ -10,5 +10,6 @@ https://forum.ruby.org.au/u/admin-login
 Discourse requires regular activity if we want to maintain it. 
 
 There is a heartbeat post located here. 
+
 https://forum.ruby.org.au/t/this-is-a-heatbeat-topic/1432
 
