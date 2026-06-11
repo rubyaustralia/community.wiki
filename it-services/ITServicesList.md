@@ -46,5 +46,5 @@ See [[Google Groups|GoogleGroups]].
   * [[Website Management|Websites]] - how to manage site deployment and updates
     * [[Ruby AU|Websites#ruby-australia-website]]
     * [[RubyConf AU|Websites#rubyconf-au-website]]
-    * [[Ruby Forum|Forum]] - DEPRECIATED forum hosted by discourse
+    * [[Ruby Forum|DiscourseForum]] - DEPRECIATED forum hosted by discourse
     * [[Events and Campaigns|Events-And-Campaigns]] - how to create an event and send an email campaign
