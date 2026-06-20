@@ -138,7 +138,8 @@ As the President when you receive
   - Head to https://rubyau.slack.com/admin/user_groups
   - Add their handle to @rubyau_committee
   - Have the previous holder of their role add them to their specific role
-  - (To be added to a private channel via a role, the user adding them must also be a member)
+  - (ie. have the previous @meetup-lead add the role for the next @meetup-lead) 
+  - (To be added to a private channel via a role, the user adding them must also be a member of that channel)
   - If your account is not a member of one of the channels relevant to their role, they won't be added
 - Google account for Committee Google Group: google_account
   - To ensure that committee members have access to the appropriate Google Driver folders, and get included in the Google Calendar invite for the committee meeting they are added to the committee Google Group. 
@@ -152,3 +153,4 @@ As the President when you receive
 - Github username for rubyaustralia committee team: username
   - Go to https://github.com/orgs/rubyaustralia/teams/committee
   - Select "Add a member"
+  - Add their github account
