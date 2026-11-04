@@ -1,3 +1,7 @@
+# Agenda for General Meetings
+
+* [[2026 Annual General Meeting|SGMMinutes20261126]] (20261126)
+
 # Minutes of General Meetings
 
 * [[2026 Special General Meeting|SGMMinutes20260705]] (20260705)
