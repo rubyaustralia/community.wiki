@@ -37,15 +37,12 @@ The agenda will be as follows:
 
 * Committee Elections
     * Explanation of election procedures
+    * [Role Descriptions](https://github.com/rubyaustralia/community/wiki/Committee)
     * President
         * Overview of responsibilities
         * Nominations and Questions
         * Election
     * Secretary
-        * Overview of responsibilities
-        * Nominations and Questions
-        * Election
-    * Treasurer
         * Overview of responsibilities
         * Nominations and Questions
         * Election
