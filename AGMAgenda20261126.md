@@ -1,6 +1,6 @@
-Ruby Australia - General Meeting
-Date: 26/11/2026
-Time: 19:15 / 7:15PM AEDT
+# Ruby Australia - Annual General Meeting 2026<br>
+Date: 26/11/2026<br>
+Time: 19:15 / 7:15PM AEDT<br>
 Location: Hybrid 
 - via [Zoom](https://us02web.zoom.us/j/85715953978?pwd=z618OcqA4ywZSp0UU8PgYW4xZ9dGKA.1) and also in-person at Ruby Melbourne. 
 
