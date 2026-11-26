@@ -11,8 +11,7 @@ The agenda will be as follows:
 * Welcome and Introduction
     * Acknowledgement of Country
     * Chairperson Introduction
-    * Approval of Previous Minutes
-    * Ruby Australia's Purpose
+    * Approval of [Previous Meeting Minutes](https://github.com/rubyaustralia/community/wiki/SGMMinutes20260705)
     * Introduce Current Committee
 * Reports from Committee
     * President Report
