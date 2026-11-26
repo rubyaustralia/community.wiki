@@ -36,6 +36,9 @@ The agenda will be as follows:
       -  Successfully run in Sydney
     * Rails Girls - Reports
       * No coordinator
+* Website
+  * https://ruby.au domain acquired
+  * Progress on the Meetup alternative
 * Meetups
     * Adelaide
       * 2 Meetups run successfully
