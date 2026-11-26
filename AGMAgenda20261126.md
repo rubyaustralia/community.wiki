@@ -13,6 +13,15 @@ The agenda will be as follows:
     * Chairperson Introduction
     * Approval of [Previous Meeting Minutes](https://github.com/rubyaustralia/community/wiki/SGMMinutes20260705)
     * Introduce Current Committee
+      * Nick Wolf - President 
+      * Tarun Mookhey - Treasurer
+      * Perryn Fowler - Secretary
+      * Helen Stonehouse
+      * John Sherwood
+      * Toby Nieboer
+      * Jojo Hall
+      * Lee Sheppard
+      * Jack Chen
 * Reports from Committee
     * President Report
     * Treasurer Report
@@ -20,17 +29,29 @@ The agenda will be as follows:
     * Sponsorship Report
 * Events Update
     * RubyConf AU - Report
+      -  18th-19th March 2027
+      -  The Rendezvous Hotel
+      -  Narrm / Melbourne CBD
     * Ruby Retreat - Report
+      -  Successfully run in Sydney
     * Rails Girls - Reports
+      * No coordinator
 * Meetups
     * Adelaide
+      * 2 Meetups run successfully
     * Brisbane
+      * 7 Meetups run successfully
+      * BrisRails brought officially under Ruby Australia's umbrella
     * Melbourne
+      * 11 Meetups run successfully
     * Perth
+      * 4 Meetups run successfully
     * Sydney
+      * 9 Meetups run successfully
 * Special Resolutions
-
+  - No Resolutions 
 * Resolutions
+  - No Resolutions 
 
 * Committee Elections
     * Explanation of election procedures
