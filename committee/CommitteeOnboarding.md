@@ -33,11 +33,15 @@ Here are my details
   Github username for rubyaustralia committee team: username
 ```
 Use the above template so they know to complete all tasks
-- [ ] Confirm the President has added you to all of them
+- [ ] Confirm the President has added your role to all of them (committee / Secretary / Treasurer / President / Etc) 
+  - [ ] President adds your Slack handle to [committee group](https://app.slack.com/manage/T039RN1PH/people/groups/S05SQGNBEFQ/details)
+  - [ ] President adds your Google Account / Gmail account to [Committee Google Group](https://groups.google.com/u/0/a/ruby.org.au/g/committee)
+  - [ ] President adds your email to [1Password](https://rubyau.1password.com/groups?currentPage=1)
+  - [ ] President adds your Ruby account to [committee](https://ruby.org.au/admin/dashboard) 
 - [ ] Confirm the Committee meeting is showing in your calendar
 - [ ] Confirm you have Zoom to join the committee meeting
 - [ ] Confirm your slack handle has been added to @rubyau_committee in Slack
-- [ ] Confirm your slack handle has been added to relevant Slack channels for your role
+- [ ] Confirm your slack handle has been added to relevant Slack role
 - [ ] Submit a PR to github.com/rubyaustralia/ruby_au adding you to [the committee page &nearr;](https://ruby.org.au/committee-members)
   - Include: full name, summary, any link and profile photo
 
